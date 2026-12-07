@@ -18,7 +18,8 @@
   <a href="https://dartbrowser.com"><img alt="Website: dartbrowser.com" src="https://img.shields.io/badge/website-dartbrowser.com-141414?style=flat-square"></a>
   <a href="https://dartbrowser.com/private-beta.html"><img alt="Status: private beta" src="https://img.shields.io/badge/status-private%20beta-B5E853?style=flat-square&labelColor=141414"></a>
   <a href="https://dartbrowser.com/browser.html"><img alt="Full release: Q1 2027" src="https://img.shields.io/badge/full%20release-Q1%202027-4B55DB?style=flat-square&labelColor=141414"></a>
-  <a href="https://dartbrowser.com"><img alt="Dart Browser Tools: 86 tools, live" src="https://img.shields.io/badge/tools-86%20live-BFD9FF?style=flat-square&labelColor=141414"></a>
+  <a href="https://dartbrowser.com"><img alt="Dart Browser Tools: 674 tools, live" src="https://img.shields.io/badge/tools-674%20live-BFD9FF?style=flat-square&labelColor=141414"></a>
+  <a href="https://github.com/dartbrowser/dart-browser-tools"><img alt="Tools: open source, GPL-3.0" src="https://img.shields.io/badge/tools-open%20source%20%C2%B7%20GPL--3.0-E3D3BD?style=flat-square&labelColor=141414"></a>
 </p>
 
 ## About Dart Browser
@@ -30,7 +31,7 @@ Every browser made in the last decade has been optimised to serve the platform b
 | | |
 | --- | --- |
 | **Status** | Private beta on macOS and Windows, with Linux in private beta too. **Full release in Q1 2027.** |
-| **Use something today** | [Dart Browser Tools](https://dartbrowser.com): 86 free developer tools that run in your browser |
+| **Use something today** | [Dart Browser Tools](https://dartbrowser.com): 674 free tools for images, PDFs, data, code, files and media that run in your browser ([open source](https://github.com/dartbrowser/dart-browser-tools)) |
 | **Get the beta** | [Request private beta access](https://dartbrowser.com/private-beta.html) or write to [team@dartbrowser.com](mailto:team@dartbrowser.com) |
 | **Built in** | Delhi and San Francisco |
 
@@ -39,30 +40,35 @@ Every browser made in the last decade has been optimised to serve the platform b
 ## Dart Browser Tools · live now
 
 <a href="https://dartbrowser.com">
-  <img src="assets/dart-browser-tools.png" alt="Dart Browser Tools. Every tool you need. Right in your browser." width="100%">
+  <img src="assets/dart-browser-tools.png" alt="Dart Browser Tools. Every tool you need. Right in your browser. 674 free tools for images, PDFs, data, code, files and media." width="100%">
 </a>
 
-**[dartbrowser.com](https://dartbrowser.com)** opens on 86 free developer tools, built the same way the browser is: your data stays on your machine.
+**[dartbrowser.com](https://dartbrowser.com)** opens on 674 free tools in 13 categories, built the same way the browser is: your data stays on your machine.
 
-- **Nothing is uploaded.** Text you paste and files you drop are processed by your own browser.
-- **No account, no trackers.** Favourites and settings stay in your browser's local storage.
-- **Works offline.** The tools are cached on your device after your first visit, and can be installed as an app.
-- **Open source.** Free software under GPL-3.0, with the full source in [dart-browser-tools](https://github.com/dartbrowser/dart-browser-tools).
+- **Nothing is uploaded.** Files you drop and text you paste are processed by your own browser. There is no server-side processing.
+- **No account, no trackers.** No cookies, analytics or ads. Favourites, recent tools and settings stay in your browser's local storage.
+- **Works offline.** Tools are cached after your first visit; save them all in Settings, or install the site as an app.
+- **Open source.** Free software under GPL-3.0. The full source, build script and tests are in [**dart-browser-tools**](https://github.com/dartbrowser/dart-browser-tools).
 
-**Popular:** [JSON prettify](https://dartbrowser.com/json-prettify) · [Base64](https://dartbrowser.com/base64-string-converter) · [JWT parser](https://dartbrowser.com/jwt-parser) · [UUID generator](https://dartbrowser.com/uuid-generator) · [Hash text](https://dartbrowser.com/hash-text) · [Regex tester](https://dartbrowser.com/regex-tester) · [QR code generator](https://dartbrowser.com/qrcode-generator) · [Date-time converter](https://dartbrowser.com/date-converter) · [Crontab generator](https://dartbrowser.com/crontab-generator) · [IPv4 subnet calculator](https://dartbrowser.com/ipv4-subnet-calculator)
+**Popular:** [Image Compressor](https://dartbrowser.com/tools/image-compress/) · [Merge PDF](https://dartbrowser.com/tools/pdf-merge/) · [Compress PDF](https://dartbrowser.com/tools/pdf-compress/) · [Background Remover](https://dartbrowser.com/tools/remove-background/) · [Sign PDF](https://dartbrowser.com/tools/pdf-sign/) · [JSON Formatter](https://dartbrowser.com/tools/json-formatter/) · [Password Generator](https://dartbrowser.com/tools/password-generator/) · [QR Code Generator](https://dartbrowser.com/tools/qr-generator/) · [Video to GIF](https://dartbrowser.com/tools/video-to-gif/) · [Audio Trimmer & Cutter](https://dartbrowser.com/tools/audio-trimmer/) · [Unit Converter](https://dartbrowser.com/tools/unit-converter/) · [Word Counter](https://dartbrowser.com/tools/word-counter/)
 
 | Category | Tools | Try |
 | --- | :-: | --- |
-| Crypto | 11 | [Token generator](https://dartbrowser.com/token-generator), [Bcrypt](https://dartbrowser.com/bcrypt), [RSA key pair](https://dartbrowser.com/rsa-key-pair-generator), [Password strength](https://dartbrowser.com/password-strength-analyser) |
-| Converter | 20 | [Date-time](https://dartbrowser.com/date-converter), [Integer base](https://dartbrowser.com/base-converter), [YAML to JSON](https://dartbrowser.com/yaml-to-json-converter), [Markdown to HTML](https://dartbrowser.com/markdown-to-html) |
-| Web | 16 | [URL encoder](https://dartbrowser.com/url-encoder), [JWT parser](https://dartbrowser.com/jwt-parser), [HTTP status codes](https://dartbrowser.com/http-status-codes), [JSON diff](https://dartbrowser.com/json-diff) |
-| Images and videos | 4 | [QR code](https://dartbrowser.com/qrcode-generator), [Wi-Fi QR code](https://dartbrowser.com/wifi-qrcode-generator), [SVG placeholder](https://dartbrowser.com/svg-placeholder-generator) |
-| Development | 14 | [Crontab](https://dartbrowser.com/crontab-generator), [SQL prettify](https://dartbrowser.com/sql-prettify), [Docker run to Compose](https://dartbrowser.com/docker-run-to-docker-compose-converter), [Regex tester](https://dartbrowser.com/regex-tester) |
-| Network | 6 | [IPv4 subnet calculator](https://dartbrowser.com/ipv4-subnet-calculator), [MAC address lookup](https://dartbrowser.com/mac-address-lookup), [IPv6 ULA](https://dartbrowser.com/ipv6-ula-generator) |
-| Math | 3 | [Math evaluator](https://dartbrowser.com/math-evaluator), [Percentage calculator](https://dartbrowser.com/percentage-calculator) |
-| Measurement | 3 | [Chronometer](https://dartbrowser.com/chronometer), [Benchmark builder](https://dartbrowser.com/benchmark-builder) |
-| Text | 7 | [Text diff](https://dartbrowser.com/text-diff), [Text statistics](https://dartbrowser.com/text-statistics), [Lorem ipsum](https://dartbrowser.com/lorem-ipsum-generator) |
-| Data | 2 | [Phone parser](https://dartbrowser.com/phone-parser-and-formatter), [IBAN validator](https://dartbrowser.com/iban-validator-and-parser) |
+| [Images](https://dartbrowser.com/image-tools/) | 103 | [Image Compressor](https://dartbrowser.com/tools/image-compress/), [Image Resizer](https://dartbrowser.com/tools/image-resize/), [Image Converter](https://dartbrowser.com/tools/image-convert/), [Background Remover](https://dartbrowser.com/tools/remove-background/), [Photo Editor](https://dartbrowser.com/tools/photo-editor/) |
+| [PDF](https://dartbrowser.com/pdf-tools/) | 60 | [Merge PDF](https://dartbrowser.com/tools/pdf-merge/), [Compress PDF](https://dartbrowser.com/tools/pdf-compress/), [PDF Editor](https://dartbrowser.com/tools/pdf-editor/), [Sign PDF](https://dartbrowser.com/tools/pdf-sign/), [PDF to JPG](https://dartbrowser.com/tools/pdf-to-jpg/) |
+| [Developer](https://dartbrowser.com/developer-tools/) | 96 | [Base64 Encode / Decode](https://dartbrowser.com/tools/base64/), [JWT Decoder](https://dartbrowser.com/tools/jwt-decoder/), [UUID Generator](https://dartbrowser.com/tools/uuid-generator/), [Regex Tester](https://dartbrowser.com/tools/regex-tester/), [IPv4 Subnet Calculator](https://dartbrowser.com/tools/subnet-calculator/) |
+| [Utilities](https://dartbrowser.com/utility-tools/) | 97 | [Unit Converter](https://dartbrowser.com/tools/unit-converter/), [QR Code Generator](https://dartbrowser.com/tools/qr-generator/), [Loan Calculator](https://dartbrowser.com/tools/loan-calculator/), [Time Zone Converter](https://dartbrowser.com/tools/timezone-converter/) |
+| [Text](https://dartbrowser.com/text-tools/) | 81 | [Word Counter](https://dartbrowser.com/tools/word-counter/), [Case Converter](https://dartbrowser.com/tools/case-converter/), [Text Diff](https://dartbrowser.com/tools/text-diff/), [Markdown Editor](https://dartbrowser.com/tools/markdown-editor/) |
+| [Media](https://dartbrowser.com/media-tools/) | 53 | [Audio Trimmer & Cutter](https://dartbrowser.com/tools/audio-trimmer/), [Video to GIF](https://dartbrowser.com/tools/video-to-gif/), [Screen Recorder](https://dartbrowser.com/tools/screen-recorder/), [Audio Converter](https://dartbrowser.com/tools/audio-converter/) |
+| [Data](https://dartbrowser.com/data-tools/) | 43 | [JSON Formatter](https://dartbrowser.com/tools/json-formatter/), [CSV Studio](https://dartbrowser.com/tools/csv-studio/), [CSV to JSON](https://dartbrowser.com/tools/csv-to-json/), [YAML ⇄ JSON Converter](https://dartbrowser.com/tools/yaml-json/) |
+| [Design](https://dartbrowser.com/design-tools/) | 38 | [Color Converter & Picker](https://dartbrowser.com/tools/color-tools/), [CSS Gradient Generator](https://dartbrowser.com/tools/gradient-generator/), [Contrast Checker](https://dartbrowser.com/tools/contrast-checker/), [Box Shadow Generator](https://dartbrowser.com/tools/css-shadow/) |
+| [Security](https://dartbrowser.com/security-tools/) | 29 | [Password Generator](https://dartbrowser.com/tools/password-generator/), [Hash Generator](https://dartbrowser.com/tools/hash-generator/), [Encrypt Text](https://dartbrowser.com/tools/encrypt-text/), [EXIF Remover](https://dartbrowser.com/tools/exif-remover/) |
+| [Business](https://dartbrowser.com/business-tools/) | 27 | [Invoice Generator](https://dartbrowser.com/tools/invoice-generator/), [Receipt Generator](https://dartbrowser.com/tools/receipt-generator/), [Profit Margin Calculator](https://dartbrowser.com/tools/profit-margin/) |
+| [Social](https://dartbrowser.com/social-tools/) | 22 | [Instagram Post Maker](https://dartbrowser.com/tools/instagram-post-image/), [YouTube Thumbnail Maker](https://dartbrowser.com/tools/youtube-thumbnail-image/), [Social Media Character Counter](https://dartbrowser.com/tools/social-character-counter/) |
+| [Files](https://dartbrowser.com/file-tools/) | 21 | [Unzip Files](https://dartbrowser.com/tools/zip-extract/), [Create ZIP](https://dartbrowser.com/tools/zip-create/), [File Checksum Calculator](https://dartbrowser.com/tools/file-hash/), [Batch File Renamer](https://dartbrowser.com/tools/batch-rename/) |
+| [Career](https://dartbrowser.com/career-tools/) | 4 | [Resume Builder](https://dartbrowser.com/tools/resume-builder/), [Cover Letter Builder](https://dartbrowser.com/tools/cover-letter-builder/) |
+
+[About the tools](https://dartbrowser.com/about-tools/) · [FAQ](https://dartbrowser.com/tools-faq/) · [Open source & credits](https://dartbrowser.com/tools-open-source/) · [Security](https://dartbrowser.com/tools-security/) · [Privacy](https://dartbrowser.com/tools-privacy/) · [Terms](https://dartbrowser.com/tools-terms/) · [Report a bug or request a tool](https://github.com/dartbrowser/dart-browser-tools/issues)
 
 ---
 
@@ -153,8 +159,8 @@ The Dart Browser research group works in five areas: **local inference, applied 
 ## Security and privacy
 
 - [Security and data architecture](https://dartbrowser.com/security.html): exactly what leaves your machine, and when.
-- [Privacy policy](https://dartbrowser.com/privacy.html) and [terms](https://dartbrowser.com/terms.html).
-- Found a vulnerability? Write to [security@dartbrowser.com](mailto:security@dartbrowser.com).
+- [Privacy policy](https://dartbrowser.com/privacy.html) and [terms](https://dartbrowser.com/terms.html) for the browser; [tools privacy policy](https://dartbrowser.com/tools-privacy/) and [tools terms](https://dartbrowser.com/tools-terms/) for Dart Browser Tools.
+- Found a vulnerability in the browser, the tools or this organisation's repositories? Write to [security@dartbrowser.com](mailto:security@dartbrowser.com).
 
 ## Careers
 
@@ -171,7 +177,8 @@ Four open roles, all remote: **Senior Browser Engineer**, **Cryptography Enginee
 | Press | [press@dartbrowser.com](mailto:press@dartbrowser.com) |
 | Legal | [legal@dartbrowser.com](mailto:legal@dartbrowser.com) |
 | Address | Dart Browser, LG-41, A 2/3, Lusa Tower, Azadpur, Delhi 110033, India |
-| Elsewhere | [Website](https://dartbrowser.com) · [LinkedIn](https://linkedin.com/company/dart-browser) |
+| Tools bugs & requests | [GitHub issues](https://github.com/dartbrowser/dart-browser-tools/issues) |
+| Elsewhere | [Website](https://dartbrowser.com) · [GitHub](https://github.com/dartbrowser) · [LinkedIn](https://linkedin.com/company/dart-browser) |
 
 A person reads every message. [Contact page →](https://dartbrowser.com/contact.html)
 
