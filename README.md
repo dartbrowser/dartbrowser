@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://dartbrowser.com"><b>Tools</b></a> &nbsp;·&nbsp;
+  <a href="https://dartbrowser.com/dartbox.html">DartBox</a> &nbsp;·&nbsp;
   <a href="https://dartbrowser.com/browser.html">Browser</a> &nbsp;·&nbsp;
   <a href="https://dartbrowser.com/features.html">Features</a> &nbsp;·&nbsp;
   <a href="https://dartbrowser.com/security.html">Security</a> &nbsp;·&nbsp;
@@ -20,6 +21,7 @@
   <a href="https://dartbrowser.com/browser.html"><img alt="Full release: Q1 2027" src="https://img.shields.io/badge/full%20release-Q1%202027-4B55DB?style=flat-square&labelColor=141414"></a>
   <a href="https://dartbrowser.com"><img alt="Dart Browser Tools: 674 tools, live" src="https://img.shields.io/badge/tools-674%20live-BFD9FF?style=flat-square&labelColor=141414"></a>
   <a href="https://github.com/dartbrowser/dart-browser-tools"><img alt="Tools: open source, GPL-3.0" src="https://img.shields.io/badge/tools-open%20source%20%C2%B7%20GPL--3.0-E3D3BD?style=flat-square&labelColor=141414"></a>
+  <a href="https://github.com/dartbrowser/dartbox"><img alt="DartBox: open source, Apache-2.0" src="https://img.shields.io/badge/dartbox-open%20source%20%C2%B7%20Apache--2.0-C0EBC9?style=flat-square&labelColor=141414"></a>
 </p>
 
 ## About Dart Browser
@@ -31,7 +33,7 @@ Every browser made in the last decade has been optimised to serve the platform b
 | | |
 | --- | --- |
 | **Status** | Private beta on macOS and Windows, with Linux in private beta too. **Full release in Q1 2027.** |
-| **Use something today** | [Dart Browser Tools](https://dartbrowser.com): 674 free tools for images, PDFs, data, code, files and media that run in your browser ([open source](https://github.com/dartbrowser/dart-browser-tools)) |
+| **Use something today** | [Dart Browser Tools](https://dartbrowser.com): 674 free tools for images, PDFs, data, code, files and media that run in your browser ([open source](https://github.com/dartbrowser/dart-browser-tools))<br>[DartBox](https://dartbrowser.com/dartbox.html): disposable computers for your AI agents, built on your own Mac ([open source](https://github.com/dartbrowser/dartbox)) |
 | **Get the beta** | [Request private beta access](https://dartbrowser.com/private-beta.html) or write to [team@dartbrowser.com](mailto:team@dartbrowser.com) |
 | **Built in** | Delhi and San Francisco |
 
@@ -69,6 +71,29 @@ Every browser made in the last decade has been optimised to serve the platform b
 | [Career](https://dartbrowser.com/career-tools/) | 4 | [Resume Builder](https://dartbrowser.com/tools/resume-builder/), [Cover Letter Builder](https://dartbrowser.com/tools/cover-letter-builder/) |
 
 [About the tools](https://dartbrowser.com/about-tools/) · [FAQ](https://dartbrowser.com/tools-faq/) · [Open source & credits](https://dartbrowser.com/tools-open-source/) · [Security](https://dartbrowser.com/tools-security/) · [Privacy](https://dartbrowser.com/tools-privacy/) · [Terms](https://dartbrowser.com/tools-terms/) · [Report a bug or request a tool](https://github.com/dartbrowser/dart-browser-tools/issues)
+
+---
+
+## DartBox · new and open source
+
+<a href="https://dartbrowser.com/dartbox.html">
+  <img src="assets/dartbox.png" alt="DartBox. Let agents loose. Keep your Mac. Disposable computers for your AI agents: each one gets a virtual machine of its own, with root, and none of your files, clipboard or devices." width="100%">
+</a>
+
+**[DartBox](https://dartbrowser.com/dartbox.html)** gives every AI agent a computer of its own on the Mac you already have, so your agents get root without getting your Mac, and you don't need a second one for them. It is built on [UTM](https://github.com/utmapp/UTM) and takes its security model from [Dangerzone](https://dangerzone.rocks): treat what runs inside as hostile, isolate it, and keep nothing it touched.
+
+- **Disposable.** Every run starts from a template you set up once, and everything the guest changed is deleted when it stops.
+- **Isolated.** No shared clipboard, folders, USB devices or microphone. Guests are never bridged onto your network, and a session can be fully offline.
+- **Made for agents.** `dartctl` creates sessions, runs commands as root, moves files in and out, takes screenshots and destroys the session when the work is done. `dartctl panic` stops everything at once.
+- **Built by you.** Free software under Apache-2.0. One command builds it on your Mac, with no Apple Developer account.
+
+```sh
+git clone https://github.com/dartbrowser/dartbox.git
+cd dartbox
+./scripts/build_from_source.sh --install
+```
+
+[Product page](https://dartbrowser.com/dartbox.html) · [Build from source](https://dartbrowser.com/dartbox-build.html) · [Source code](https://github.com/dartbrowser/dartbox) · [Agent guide](https://github.com/dartbrowser/dartbox/blob/main/Documentation/Agents.md) · [Security model](https://github.com/dartbrowser/dartbox/blob/main/Documentation/SecurityModel.md)
 
 ---
 
@@ -160,7 +185,7 @@ The Dart Browser research group works in five areas: **local inference, applied 
 
 - [Security and data architecture](https://dartbrowser.com/security.html): exactly what leaves your machine, and when.
 - [Privacy policy](https://dartbrowser.com/privacy.html) and [terms](https://dartbrowser.com/terms.html) for the browser; [tools privacy policy](https://dartbrowser.com/tools-privacy/) and [tools terms](https://dartbrowser.com/tools-terms/) for Dart Browser Tools.
-- Found a vulnerability in the browser, the tools or this organisation's repositories? Write to [security@dartbrowser.com](mailto:security@dartbrowser.com).
+- Found a vulnerability in the browser, the tools or this organisation's repositories? Write to [security@dartbrowser.com](mailto:security@dartbrowser.com). For DartBox you can also use GitHub's [private vulnerability reporting](https://github.com/dartbrowser/dartbox/security/advisories/new).
 
 ## Careers
 
@@ -178,10 +203,11 @@ Four open roles, all remote: **Senior Browser Engineer**, **Cryptography Enginee
 | Legal | [legal@dartbrowser.com](mailto:legal@dartbrowser.com) |
 | Address | Dart Browser, LG-41, A 2/3, Lusa Tower, Azadpur, Delhi 110033, India |
 | Tools bugs & requests | [GitHub issues](https://github.com/dartbrowser/dart-browser-tools/issues) |
+| DartBox bugs | [GitHub issues](https://github.com/dartbrowser/dartbox/issues) |
 | Elsewhere | [Website](https://dartbrowser.com) · [GitHub](https://github.com/dartbrowser) · [LinkedIn](https://linkedin.com/company/dart-browser) |
 
 A person reads every message. [Contact page →](https://dartbrowser.com/contact.html)
 
 ---
 
-<sub>Dart Browser is built on Chromium, an independent open-source project. We are not affiliated with or endorsed by Google.</sub>
+<sub>DartBox is free software under Apache-2.0, based on UTM. Dart Browser is built on Chromium, an independent open-source project. We are not affiliated with or endorsed by Google.</sub>
