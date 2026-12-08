@@ -62,6 +62,8 @@ Then give your agents the newest Ubuntu, downloaded for your Mac's processor str
 curl -fsSL https://dartbrowser.com/dartbox/ubuntu.sh | bash
 ```
 
+It has no desktop, since most agents work in a terminal. For agents that use the screen, add `-s -- --desktop` after `bash` to get the desktop version.
+
 [Product page](https://dartbrowser.com/) · [Build from source](https://dartbrowser.com/dartbox-build.html) · [Source code](https://github.com/dartbrowser/dartbox) · [Agent guide](https://github.com/dartbrowser/dartbox/blob/main/Documentation/Agents.md) · [Security model](https://github.com/dartbrowser/dartbox/blob/main/Documentation/SecurityModel.md) · [Privacy](https://dartbrowser.com/dartbox-privacy.html) · [Terms](https://dartbrowser.com/dartbox-terms.html)
 
 ---
