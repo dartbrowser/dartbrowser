@@ -56,6 +56,12 @@ Every browser made in the last decade has been optimised to serve the platform b
 curl -fsSL https://dartbrowser.com/dartbox/install.sh | bash
 ```
 
+Then give your agents the newest Ubuntu, downloaded for your Mac's processor straight from Ubuntu's own servers and set up as a template in a few minutes:
+
+```sh
+curl -fsSL https://dartbrowser.com/dartbox/ubuntu.sh | bash
+```
+
 [Product page](https://dartbrowser.com/) · [Build from source](https://dartbrowser.com/dartbox-build.html) · [Source code](https://github.com/dartbrowser/dartbox) · [Agent guide](https://github.com/dartbrowser/dartbox/blob/main/Documentation/Agents.md) · [Security model](https://github.com/dartbrowser/dartbox/blob/main/Documentation/SecurityModel.md) · [Privacy](https://dartbrowser.com/dartbox-privacy.html) · [Terms](https://dartbrowser.com/dartbox-terms.html)
 
 ---
