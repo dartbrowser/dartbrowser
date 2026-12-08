@@ -3,8 +3,8 @@
 </a>
 
 <p align="center">
-  <a href="https://dartbrowser.com"><b>Tools</b></a> &nbsp;·&nbsp;
-  <a href="https://dartbrowser.com/dartbox.html">DartBox</a> &nbsp;·&nbsp;
+  <a href="https://dartbrowser.com/"><b>DartBox</b></a> &nbsp;·&nbsp;
+  <a href="https://dartbrowser.com/tools/">Tools</a> &nbsp;·&nbsp;
   <a href="https://dartbrowser.com/browser.html">Browser</a> &nbsp;·&nbsp;
   <a href="https://dartbrowser.com/features.html">Features</a> &nbsp;·&nbsp;
   <a href="https://dartbrowser.com/security.html">Security</a> &nbsp;·&nbsp;
@@ -17,11 +17,11 @@
 
 <p align="center">
   <a href="https://dartbrowser.com"><img alt="Website: dartbrowser.com" src="https://img.shields.io/badge/website-dartbrowser.com-141414?style=flat-square"></a>
+  <a href="https://github.com/dartbrowser/dartbox"><img alt="DartBox: open source, Apache-2.0" src="https://img.shields.io/badge/dartbox-open%20source%20%C2%B7%20Apache--2.0-C0EBC9?style=flat-square&labelColor=141414"></a>
   <a href="https://dartbrowser.com/private-beta.html"><img alt="Status: private beta" src="https://img.shields.io/badge/status-private%20beta-B5E853?style=flat-square&labelColor=141414"></a>
   <a href="https://dartbrowser.com/browser.html"><img alt="Full release: Q1 2027" src="https://img.shields.io/badge/full%20release-Q1%202027-4B55DB?style=flat-square&labelColor=141414"></a>
-  <a href="https://dartbrowser.com"><img alt="Dart Browser Tools: 674 tools, live" src="https://img.shields.io/badge/tools-674%20live-BFD9FF?style=flat-square&labelColor=141414"></a>
+  <a href="https://dartbrowser.com/tools/"><img alt="Dart Browser Tools: 674 tools, live" src="https://img.shields.io/badge/tools-674%20live-BFD9FF?style=flat-square&labelColor=141414"></a>
   <a href="https://github.com/dartbrowser/dart-browser-tools"><img alt="Tools: open source, GPL-3.0" src="https://img.shields.io/badge/tools-open%20source%20%C2%B7%20GPL--3.0-E3D3BD?style=flat-square&labelColor=141414"></a>
-  <a href="https://github.com/dartbrowser/dartbox"><img alt="DartBox: open source, Apache-2.0" src="https://img.shields.io/badge/dartbox-open%20source%20%C2%B7%20Apache--2.0-C0EBC9?style=flat-square&labelColor=141414"></a>
 </p>
 
 ## About Dart Browser
@@ -33,19 +33,40 @@ Every browser made in the last decade has been optimised to serve the platform b
 | | |
 | --- | --- |
 | **Status** | Private beta on macOS and Windows, with Linux in private beta too. **Full release in Q1 2027.** |
-| **Use something today** | [Dart Browser Tools](https://dartbrowser.com): 674 free tools for images, PDFs, data, code, files and media that run in your browser ([open source](https://github.com/dartbrowser/dart-browser-tools))<br>[DartBox](https://dartbrowser.com/dartbox.html): disposable computers for your AI agents on your Mac, installed with one command ([open source](https://github.com/dartbrowser/dartbox)) |
+| **Use something today** | [DartBox](https://dartbrowser.com/): disposable computers for your AI agents on your Mac, installed with one command ([open source](https://github.com/dartbrowser/dartbox))<br>[Dart Browser Tools](https://dartbrowser.com/tools/): 674 free tools for images, PDFs, data, code, files and media that run in your browser ([open source](https://github.com/dartbrowser/dart-browser-tools)) |
 | **Get the beta** | [Request private beta access](https://dartbrowser.com/private-beta.html) or write to [team@dartbrowser.com](mailto:team@dartbrowser.com) |
 | **Built in** | Delhi and San Francisco |
 
 ---
 
+## DartBox · new and open source
+
+<a href="https://dartbrowser.com/">
+  <img src="assets/dartbox.png" alt="DartBox. Let agents loose. Keep your Mac. Disposable computers for your AI agents: each one gets a virtual machine of its own, with root, and none of your files, clipboard or devices." width="100%">
+</a>
+
+**[DartBox](https://dartbrowser.com/)** gives every AI agent a computer of its own on the Mac you already have, so your agents get root without getting your Mac, and you don't need a second one for them. It is built on [UTM](https://github.com/utmapp/UTM) and takes its security model from [Dangerzone](https://dangerzone.rocks): treat what runs inside as hostile, isolate it, and keep nothing it touched.
+
+- **Disposable.** Every run starts from a template you set up once, and everything the guest changed is deleted when it stops.
+- **Isolated.** No shared clipboard, folders, USB devices or microphone. Guests are never bridged onto your network, and a session can be fully offline.
+- **Made for agents.** `dartctl` creates sessions, runs commands as root, moves files in and out, takes screenshots and destroys the session when the work is done. `dartctl panic` stops everything at once.
+- **One command to install.** Free software under Apache-2.0, built in public by GitHub Actions, with checksums and build attestations. No Xcode, no account.
+
+```sh
+curl -fsSL https://dartbrowser.com/dartbox/install.sh | bash
+```
+
+[Product page](https://dartbrowser.com/) · [Build from source](https://dartbrowser.com/dartbox-build.html) · [Source code](https://github.com/dartbrowser/dartbox) · [Agent guide](https://github.com/dartbrowser/dartbox/blob/main/Documentation/Agents.md) · [Security model](https://github.com/dartbrowser/dartbox/blob/main/Documentation/SecurityModel.md) · [Privacy](https://dartbrowser.com/dartbox-privacy.html) · [Terms](https://dartbrowser.com/dartbox-terms.html)
+
+---
+
 ## Dart Browser Tools · live now
 
-<a href="https://dartbrowser.com">
+<a href="https://dartbrowser.com/tools/">
   <img src="assets/dart-browser-tools.png" alt="Dart Browser Tools. Every tool you need. Right in your browser. 674 free tools for images, PDFs, data, code, files and media." width="100%">
 </a>
 
-**[dartbrowser.com](https://dartbrowser.com)** opens on 674 free tools in 13 categories, built the same way the browser is: your data stays on your machine.
+**[dartbrowser.com/tools](https://dartbrowser.com/tools/)** has 674 free tools in 13 categories, built the same way the browser is: your data stays on your machine.
 
 - **Nothing is uploaded.** Files you drop and text you paste are processed by your own browser. There is no server-side processing.
 - **No account, no trackers.** No cookies, analytics or ads. Favourites, recent tools and settings stay in your browser's local storage.
@@ -71,27 +92,6 @@ Every browser made in the last decade has been optimised to serve the platform b
 | [Career](https://dartbrowser.com/career-tools/) | 4 | [Resume Builder](https://dartbrowser.com/tools/resume-builder/), [Cover Letter Builder](https://dartbrowser.com/tools/cover-letter-builder/) |
 
 [About the tools](https://dartbrowser.com/about-tools/) · [FAQ](https://dartbrowser.com/tools-faq/) · [Open source & credits](https://dartbrowser.com/tools-open-source/) · [Security](https://dartbrowser.com/tools-security/) · [Privacy](https://dartbrowser.com/tools-privacy/) · [Terms](https://dartbrowser.com/tools-terms/) · [Report a bug or request a tool](https://github.com/dartbrowser/dart-browser-tools/issues)
-
----
-
-## DartBox · new and open source
-
-<a href="https://dartbrowser.com/dartbox.html">
-  <img src="assets/dartbox.png" alt="DartBox. Let agents loose. Keep your Mac. Disposable computers for your AI agents: each one gets a virtual machine of its own, with root, and none of your files, clipboard or devices." width="100%">
-</a>
-
-**[DartBox](https://dartbrowser.com/dartbox.html)** gives every AI agent a computer of its own on the Mac you already have, so your agents get root without getting your Mac, and you don't need a second one for them. It is built on [UTM](https://github.com/utmapp/UTM) and takes its security model from [Dangerzone](https://dangerzone.rocks): treat what runs inside as hostile, isolate it, and keep nothing it touched.
-
-- **Disposable.** Every run starts from a template you set up once, and everything the guest changed is deleted when it stops.
-- **Isolated.** No shared clipboard, folders, USB devices or microphone. Guests are never bridged onto your network, and a session can be fully offline.
-- **Made for agents.** `dartctl` creates sessions, runs commands as root, moves files in and out, takes screenshots and destroys the session when the work is done. `dartctl panic` stops everything at once.
-- **One command to install.** Free software under Apache-2.0, built in public by GitHub Actions, with checksums and build attestations. No Xcode, no account.
-
-```sh
-curl -fsSL https://dartbrowser.com/dartbox/install.sh | bash
-```
-
-[Product page](https://dartbrowser.com/dartbox.html) · [Build from source](https://dartbrowser.com/dartbox-build.html) · [Source code](https://github.com/dartbrowser/dartbox) · [Agent guide](https://github.com/dartbrowser/dartbox/blob/main/Documentation/Agents.md) · [Security model](https://github.com/dartbrowser/dartbox/blob/main/Documentation/SecurityModel.md) · [Privacy](https://dartbrowser.com/dartbox-privacy.html) · [Terms](https://dartbrowser.com/dartbox-terms.html)
 
 ---
 
