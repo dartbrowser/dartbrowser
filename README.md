@@ -33,7 +33,7 @@ Every browser made in the last decade has been optimised to serve the platform b
 | | |
 | --- | --- |
 | **Status** | Private beta on macOS and Windows, with Linux in private beta too. **Full release in Q1 2027.** |
-| **Use something today** | [Dart Browser Tools](https://dartbrowser.com): 674 free tools for images, PDFs, data, code, files and media that run in your browser ([open source](https://github.com/dartbrowser/dart-browser-tools))<br>[DartBox](https://dartbrowser.com/dartbox.html): disposable computers for your AI agents, built on your own Mac ([open source](https://github.com/dartbrowser/dartbox)) |
+| **Use something today** | [Dart Browser Tools](https://dartbrowser.com): 674 free tools for images, PDFs, data, code, files and media that run in your browser ([open source](https://github.com/dartbrowser/dart-browser-tools))<br>[DartBox](https://dartbrowser.com/dartbox.html): disposable computers for your AI agents on your Mac, installed with one command ([open source](https://github.com/dartbrowser/dartbox)) |
 | **Get the beta** | [Request private beta access](https://dartbrowser.com/private-beta.html) or write to [team@dartbrowser.com](mailto:team@dartbrowser.com) |
 | **Built in** | Delhi and San Francisco |
 
@@ -85,15 +85,13 @@ Every browser made in the last decade has been optimised to serve the platform b
 - **Disposable.** Every run starts from a template you set up once, and everything the guest changed is deleted when it stops.
 - **Isolated.** No shared clipboard, folders, USB devices or microphone. Guests are never bridged onto your network, and a session can be fully offline.
 - **Made for agents.** `dartctl` creates sessions, runs commands as root, moves files in and out, takes screenshots and destroys the session when the work is done. `dartctl panic` stops everything at once.
-- **Built by you.** Free software under Apache-2.0. One command builds it on your Mac, with no Apple Developer account.
+- **One command to install.** Free software under Apache-2.0, built in public by GitHub Actions, with checksums and build attestations. No Xcode, no account.
 
 ```sh
-git clone https://github.com/dartbrowser/dartbox.git
-cd dartbox
-./scripts/build_from_source.sh --install
+curl -fsSL https://dartbrowser.com/dartbox/install.sh | bash
 ```
 
-[Product page](https://dartbrowser.com/dartbox.html) · [Build from source](https://dartbrowser.com/dartbox-build.html) · [Source code](https://github.com/dartbrowser/dartbox) · [Agent guide](https://github.com/dartbrowser/dartbox/blob/main/Documentation/Agents.md) · [Security model](https://github.com/dartbrowser/dartbox/blob/main/Documentation/SecurityModel.md)
+[Product page](https://dartbrowser.com/dartbox.html) · [Build from source](https://dartbrowser.com/dartbox-build.html) · [Source code](https://github.com/dartbrowser/dartbox) · [Agent guide](https://github.com/dartbrowser/dartbox/blob/main/Documentation/Agents.md) · [Security model](https://github.com/dartbrowser/dartbox/blob/main/Documentation/SecurityModel.md) · [Privacy](https://dartbrowser.com/dartbox-privacy.html) · [Terms](https://dartbrowser.com/dartbox-terms.html)
 
 ---
 
